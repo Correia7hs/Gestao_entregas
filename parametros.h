@@ -9,17 +9,19 @@
 #define ARQUIVO_MOTORISTA "motoristas.csv"
 #define ARQUIVO_ENTREGASTR "entregas_triagem.csv"
 #define ARQUIVO_MULTIUSO "multi.csv" //Arquivo que poderá ser usado para qualquer finalidade no projeto
+#define ARQUIVO_TROCA "troca.csv" //Arquivo para fazer atualizações ou exclusões
+#define ARQUIVO_CAPITAIS "capitais_brasil_1.csv" //Arquivo com latitude e longitude das capitais (usado no cálculo do frete)
 
 extern const char *Veiculos[];
 extern const char *Status[];
 extern const char *Status_encomenda[];
-extern const int Carga[];
-extern const int km_l[];
+extern const float Carga[];
+extern const float km_l[];
 
 typedef struct{ 
     char tipo_veiculo[MENOR];
     char placa[MENOR];
-    int carga_max;
+    float carga_max;
 }Veiculo;
 
 typedef struct{
@@ -40,13 +42,17 @@ typedef struct{
 
 void pausar();
 void limpar_tela();
+void limpar_linha();
 void limpar_buffer();
 void garantir_pastas();
-void acessar_pasta(const char *pasta);
+void acessar_pasta(int pasta, const char *motorista, const char *data);
 void garantir_arquivos();
 int proximo_id(const char *arquivo_c);
-const char *relacionar_id_motorista(int id); 
+const char *relacionar_id_motorista(int id);
+void realacionar_rotas_cidade(const char *cidade, Motorista *m,const char *data); 
 void cadastro(int x);
 void listar(int objeto);
+void atualizar(int objeto);
+void excluir(int objeto);
 
 #endif
