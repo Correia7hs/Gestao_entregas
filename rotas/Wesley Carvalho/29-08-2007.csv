@@ -1,0 +1,4 @@
+id;cliente;origem;destino;peso;status
+113;Elisa Monteiro;Maceió;Salvador;74.0;ENTREGUE
+132;Camila Duarte;Curitiba;Salvador;21.7;DEVOLVIDA
+FRETE;2785.66
