@@ -1,2 +1,3 @@
-# Logistica_Senai
-Projeto da unidade
+# Controle_Logística
+
+Código em desenvolvimento...
