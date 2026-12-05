@@ -1,21 +1,45 @@
 id;cliente;origem;destino;peso;status
-100;Mariana Costa;São Paulo;Campinas;12.50;PENDENTE
-101;Rafael Mendes;Rio de Janeiro;Niterói;4.75;PENDENTE
-102;Beatriz Nunes;Belo Horizonte;Juiz de Fora;86.00;PENDENTE
-103;Lucas Ferreira;Curitiba;Londrina;32.40;PENDENTE
-104;Sofia Rocha;Salvador;Feira de Santana;7.25;PENDENTE
-105;Gabriela Lopes;Recife;Caruaru;18.60;PENDENTE
-106;Pedro Henrique;Fortaleza;Sobral;2.30;PENDENTE
-107;Mariana Carvalho;Goiânia;Anápolis;145.00;PENDENTE
-108;Eduardo Barros;Porto Alegre;Caxias do Sul;56.75;PENDENTE
-109;Isabela Moura;Florianópolis;Joinville;9.90;PENDENTE
-110;André Ribeiro;Vitória;Cachoeiro de Itapemirim;21.35;PENDENTE
-111;Carolina Freitas;Natal;Mossoró;16.80;PENDENTE
-112;Daniel Azevedo;João Pessoa;Campina Grande;8.25;PENDENTE
-113;Elisa Monteiro;Maceió;Arapiraca;74.00;PENDENTE
-114;Felipe Castro;Aracaju;Itabaiana;3.60;PENDENTE
-115;Giovanna Pires;Teresina;Parnaíba;45.90;PENDENTE
-116;Henrique Duarte;São Luís;Imperatriz;110.00;PENDENTE
-117;Ingrid Almeida;Campo Grande;Dourados;14.00;PENDENTE
-118;João Vitor Dias;Cuiabá;Rondonópolis;92.30;PENDENTE
-119;Letícia Ramos;Palmas;Araguaína;27.15;PENDENTE
+101;Rafael Mendes;Rio de Janeiro;Belo Horizonte;4.8;PENDENTE
+102;Beatriz Nunes;Belo Horizonte;Rio de Janeiro;86.0;PENDENTE
+103;Lucas Ferreira;Curitiba;Florianópolis;32.4;PENDENTE
+104;Sofia Rocha;Salvador;Aracaju;7.2;PENDENTE
+105;Gabriela Lopes;Recife;Maceió;18.6;PENDENTE
+106;Pedro Henrique;Fortaleza;Teresina;2.3;PENDENTE
+107;Mariana Carvalho;Goiânia;Brasília;145.0;PENDENTE
+108;Eduardo Barros;Porto Alegre;Curitiba;56.8;PENDENTE
+109;Isabela Moura;Florianópolis;Curitiba;9.9;PENDENTE
+110;André Ribeiro;Vitória;Belo Horizonte;21.4;PENDENTE
+111;Carolina Freitas;Natal;Fortaleza;16.8;PENDENTE
+112;Daniel Azevedo;João Pessoa;Recife;8.2;PENDENTE
+114;Felipe Castro;Aracaju;Salvador;3.6;PENDENTE
+115;Giovanna Pires;Teresina;Fortaleza;45.9;PENDENTE
+116;Henrique Duarte;São Luís;Belém;110.0;PENDENTE
+117;Ingrid Almeida;Campo Grande;Cuiabá;14.0;PENDENTE
+118;João Vitor Dias;Cuiabá;Goiânia;92.3;PENDENTE
+119;Letícia Ramos;Palmas;Brasília;27.1;PENDENTE
+123;Bruno Santoro;Rio de Janeiro;Belo Horizonte;15.1;PENDENTE
+124;Patrícia Gomes;Rio de Janeiro;Belo Horizonte;28.9;PENDENTE
+125;Gustavo Tavares;Rio de Janeiro;Belo Horizonte;9.4;PENDENTE
+126;Ricardo Alencar;Belo Horizonte;Rio de Janeiro;53.0;PENDENTE
+127;Larissa Farias;Belo Horizonte;Rio de Janeiro;11.8;PENDENTE
+129;Vanessa Cardoso;Salvador;Aracaju;9.5;PENDENTE
+130;Tatiane Moraes;São Paulo;Salvador;12.5;PENDENTE
+131;Rodrigo Pacheco;São Paulo;Salvador;38.0;PENDENTE
+133;Bernardo Lacerda;Rio de Janeiro;Brasília;64.2;PENDENTE
+134;Aline Siqueira;São Paulo;Brasília;5.5;PENDENTE
+135;Marcos Vinícius;Belo Horizonte;Brasília;33.3;PENDENTE
+136;Renata Figueiredo;Porto Alegre;Florianópolis;18.0;PENDENTE
+137;Otávio Brandão;São Paulo;Florianópolis;47.5;PENDENTE
+138;Débora Cunha;Manaus;Belém;25.0;PENDENTE
+139;Leandro Pinheiro;Belém;Manaus;130.0;PENDENTE
+140;Priscila Nogueira;São Paulo;Recife;9.1;PENDENTE
+141;Fábio Teixeira;Fortaleza;Recife;72.4;PENDENTE
+142;Juliana Matos;São Paulo;Rio de Janeiro;15.0;PENDENTE
+143;Wagner Costa;Vitória;Rio de Janeiro;40.6;PENDENTE
+144;Simone Andrade;Rio Branco;Porto Velho;11.2;PENDENTE
+145;Caio Barreto;Porto Velho;Manaus;58.0;PENDENTE
+146;Helena Prado;Boa Vista;Manaus;6.4;PENDENTE
+147;Murilo Cavalcanti;Macapá;Belém;19.9;PENDENTE
+148;Tânia Borges;São Paulo;Curitiba;27.7;PENDENTE
+149;Alexandre Lins;Campo Grande;Goiânia;83.1;PENDENTE
+150;Nathalia Rangel;Goiânia;São Luís;31.0;PENDENTE
