@@ -1,0 +1,6 @@
+Motorista: Wesley Carvalho
+Rota: 29-08-2007
+Encomendas finalizadas: 2
+Entregues  : 50.0% (1 de 2)
+Devolvidas : 50.0% (1 de 2)
+Insucessos : 0.0% (0 de 2)
