@@ -1,6 +1,6 @@
 # GV LOGS – Gestão de Entregas
 
-Sistema de terminal em **C** para gerenciar uma transportadora: motoristas, encomendas, rotas com cálculo de frete e relatórios de produtividade.
+Sistema em **C** via terminal para gerenciar uma transportadora: motoristas, encomendas, rotas com cálculo de frete e relatórios de produtividade.
 
 Projeto acadêmico do SENAI. Os dados ficam em arquivos `.csv` e `.txt`, sem banco de dados.
 
