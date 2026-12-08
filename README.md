@@ -11,10 +11,14 @@ Projeto acadêmico do SENAI. Os dados ficam em arquivos `.csv` e `.txt`, sem ban
 Feito para **Windows** (usa `<direct.h>`).
 
 ```bash
-gcc entregas.c parametros.c -o entregas.exe -lm
+gcc entregas.c parametros.c -o entregas.exe -lm (para compilar).
 ```
 
-Execute na mesma pasta dos arquivos `.csv`. Se os acentos aparecerem errados, ative o UTF-8 antes:
+```bash
+.\entregas (para executar).
+```
+
+Se os acentos aparecerem errados, ative o UTF-8 antes:
 
 Abra Configurações → Hora e idioma → Região → Configurações administrativas de idioma → Alterar localidade do sistema. A opção se chama "Beta: Usar Unicode UTF-8 para suporte de linguagem mundial", e o Windows pede para reiniciar depois. Após isso abra o VS CODE :)
 
